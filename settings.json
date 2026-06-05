@@ -1,0 +1,57 @@
+{
+    "workbench.colorTheme": "One Dark Pro Flat",
+    "workbench.startupEditor": "none",
+    "workbench.tips.enabled": false,
+    "workbench.sideBar.location": "right",
+    "workbench.iconTheme": "material-icon-theme",
+    "editor.minimap.enabled": false,
+    "breadcrumbs.enabled": false,
+    "material-icon-theme.hidesExplorerArrows": true,
+    "workbench.tree.enableStickyScroll": false,
+    "workbench.tree.renderIndentGuides": "none",
+    "workbench.tree.indent": 17,
+    "scm.compactFolders": false,
+    // "search.decorations.badges": true,
+    // "git.decorations.enabled": false,
+    "custom-ui-style.font.sansSerif": "Dank Mono",
+    "editor.fontFamily": "Dank Mono",
+    "editor.fontSize": 14,
+    "editor.fontLigatures": true,
+    "editor.lineHeight": 2.3,
+    "editor.mouseWheelZoom": true,
+    "workbench.statusBar.visible": false,
+    "editor.multiCursorModifier": "ctrlCmd",
+    // "editor.cursorBlinking": "solid",
+    "editor.cursorStyle":"block",
+    "workbench.colorCustomizations": {
+        "editorCursor.background": "#150314",
+        "editorCursor.foreground": "#EF96EA"
+    },
+    "editor.tokenColorCustomizations": {
+        "textMateRules": [
+            {
+                "scope": "comment",
+                "settings": {
+                    // "foreground": "#E51D8C",
+                    "fontStyle": "italic"
+                },
+            },
+        ]
+    },
+    "editor.stickyScroll.enabled": false,
+    "files.insertFinalNewline": true,
+    "editor.tabSize": 4,
+    "editor.detectIndentation": false,
+    "editor.guides.indentation": false,
+    "editor.renderWhitespace": "none",
+    "editor.renderLineHighlight": "none",
+    "editor.occurrencesHighlight": "off",
+    "editor.hideCursorInOverviewRuler": true,
+    "workbench.layoutControl.enabled": false,
+    "editor.tabCompletion": "on",
+    "editor.snippetSuggestions": "top",
+    "emmet.triggerExpansionOnTab": true,
+    "extensions.ignoreRecommendations": true,
+    "workbench.editor.editorActionsLocation": "hidden",
+    "workbench.activityBar.location": "top",
+}
