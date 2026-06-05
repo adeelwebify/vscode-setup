@@ -1,5 +1,5 @@
 {
-    "workbench.colorTheme": "One Dark Pro Flat",
+    "workbench.colorTheme": "Github Catppuccin Dark Mix",
     "workbench.startupEditor": "none",
     "workbench.tips.enabled": false,
     "workbench.sideBar.location": "right",
@@ -25,7 +25,9 @@
     "editor.cursorStyle":"block",
     "workbench.colorCustomizations": {
         "editorCursor.background": "#150314",
-        "editorCursor.foreground": "#EF96EA"
+        "editorCursor.foreground": "#EF96EA",
+         "editor.lineHighlightBackground": "#00000000",
+        "editor.lineHighlightBorder": "#00000000"
     },
     "editor.tokenColorCustomizations": {
         "textMateRules": [
